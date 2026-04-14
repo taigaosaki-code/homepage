@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoldOut風 ホームページ</title>
+    <style>
+        body { font-family: "Helvetica Neue", Arial, sans-serif; margin: 0; color: #333; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; border-bottom: 1px solid #eee; }
+        .logo { font-weight: bold; font-size: 24px; color: #FF8C00; }
+        nav a { margin-right: 20px; text-decoration: none; color: #333; font-size: 14px; }
+        .contact-btn { background: #FF8C00; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; }
+
+        .hero { background: #f9f9f9; padding: 100px 50px; text-align: center; }
+        .hero h1 { font-size: 40px; margin-bottom: 20px; }
+
+        .services { display: flex; justify-content: space-around; padding: 50px; gap: 20px; }
+        .service-card { width: 30%; padding: 20px; border: 1px solid #eee; border-radius: 10px; text-align: center; }
+        .service-card h3 { color: #FF8C00; }
+
+        @media (max-width: 768px) {
+            header { flex-direction: column; gap: 16px; padding: 20px; }
+            nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+            nav a { margin-right: 0; }
+            .hero { padding: 72px 20px; }
+            .hero h1 { font-size: 30px; }
+            .services { flex-direction: column; padding: 20px; }
+            .service-card { width: auto; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">SoldOut</div>
+    <nav>
+        <a href="#">企業理念</a>
+        <a href="#">サービス</a>
+        <a href="#">ニュース</a>
+        <a href="#" class="contact-btn">お問い合わせ</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>地方、中小企業の<br>潜在能力を解き放つ。</h1>
+    <p>デジタルと人の力で、日本の未来を支える企業の成長を支援します。</p>
+</section>
+
+<section class="services">
+    <div class="service-card">
+        <h3>Marketing</h3>
+        <p>最先端の広告運用テクノロジーを提供します。</p>
+    </div>
+    <div class="service-card">
+        <h3>Software</h3>
+        <p>独自のツール開発で企業の課題を解決します。</p>
+    </div>
+    <div class="service-card">
+        <h3>DX Support</h3>
+        <p>組織全体のデジタルシフトを伴走支援します。</p>
+    </div>
+</section>
+
+</body>
+</html>
